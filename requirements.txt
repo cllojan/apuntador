@@ -1,3 +1,5 @@
-PySide6>=6.6
-vosk>=0.3.45
-sounddevice>=0.4.6
+# Lo que necesita la app para funcionar (lo instalan run.sh y run.bat).
+PySide6>=6.6            # interfaz (Qt 6); incluye QtWebSockets, usado para OBS
+vosk>=0.3.45            # reconocimiento de voz sin internet
+sounddevice>=0.4.6      # micrófono
+numpy>=1.26             # ganancia automática del micrófono

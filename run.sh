@@ -9,6 +9,10 @@ if [ ! -d .venv ]; then
       xcb-util-keysyms xcb-util-renderutil libxkbcommon-x11
   fi
   python -m venv .venv
+fi
+# (re)instala dependencias si requirements.txt cambió desde la última vez
+if [ ! -f .venv/.installed ] || [ requirements.txt -nt .venv/.installed ]; then
   .venv/bin/pip install -r requirements.txt
+  touch .venv/.installed
 fi
 exec .venv/bin/python teleprompter.py "$@"
