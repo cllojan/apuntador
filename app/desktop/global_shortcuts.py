@@ -24,8 +24,8 @@ from PySide6.QtGui import QKeySequence
 
 from ..actions import BY_ID
 
-COMPONENT = "apuntador"
-COMPONENT_NAME = "Apuntador (teleprompter)"
+COMPONENT = "voxline"
+COMPONENT_NAME = "Voxline (teleprompter)"
 SERVICE = "org.kde.kglobalaccel"
 SET_PRESENT, NO_AUTOLOADING = 2, 4  # flags de KGlobalAccel.setShortcut
 

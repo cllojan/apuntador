@@ -1,10 +1,10 @@
-# Teleprompter
+# Voxline
 
-Texto transparente encima de todo: el ratón lo atraviesa y avanza siguiendo tu voz (sin internet, en español).
+Teleprompter de escritorio. Texto transparente encima de todo: el ratón lo atraviesa y avanza siguiendo tu voz (sin internet, en español).
 
 ## Arrancar
 
-**Desde el menú:** `bash run.sh --install-menu` añade **Apuntador** (con su icono) al menú de aplicaciones. Para quitarlo: `--uninstall-menu`. Si ya está abierta, abrirla otra vez solo muestra el panel.
+**Desde el menú:** `bash run.sh --install-menu` añade **Voxline** (con su icono) al menú de aplicaciones. Para quitarlo: `--uninstall-menu`. Si ya está abierta, abrirla otra vez solo muestra el panel.
 
 **Desde la terminal:**
 
@@ -43,7 +43,7 @@ Atajos (con el panel, el texto o la barra activos):
 En otros escritorios, crea atajos del sistema que ejecuten:
 
 ```
-/ruta/a/apuntador/.venv/bin/python /ruta/a/apuntador/teleprompter.py --cmd toggle
+/ruta/a/voxline/.venv/bin/python /ruta/a/voxline/teleprompter.py --cmd toggle
 ```
 
 Órdenes disponibles: `toggle restart up down lock faster slower bigger smaller record record_pause record_stop open edit shortcuts show quit`.

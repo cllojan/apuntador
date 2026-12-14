@@ -12,7 +12,7 @@ from pathlib import Path
 
 
 class KWinHoverFocus:
-    PLUGIN = "apuntador-hover-focus"
+    PLUGIN = "voxline-hover-focus"
     SCRIPT = Path(__file__).with_name("kwin_hover_focus.js")
 
     def __init__(self):

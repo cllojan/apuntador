@@ -2,11 +2,11 @@
 from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent  # donde se busca guion.txt
-ICON_PATH = Path(__file__).resolve().parent / "resources" / "apuntador.svg"
-DESKTOP_ID = "apuntador"  # nombre del .desktop y del icono en el menú (ver desktop/launcher.py)
+ICON_PATH = Path(__file__).resolve().parent / "resources" / "voxline.svg"
+DESKTOP_ID = "voxline"  # nombre del .desktop y del icono en el menú (ver desktop/launcher.py)
 
 MODEL_NAME = "vosk-model-small-es-0.42"  # se descarga solo en ~/.cache/vosk
-SERVER_NAME = "apuntador-teleprompter"  # canal local para las órdenes --cmd
+SERVER_NAME = "voxline"  # canal local para las órdenes --cmd
 
 # Títulos de ventana. La regla de KWin que oculta el teleprompter de las grabaciones busca
 # "Teleprompter" en el título, y desktop/kwin_hover_focus.js usa OVERLAY_TITLE y BAR_TITLE:

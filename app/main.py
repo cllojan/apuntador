@@ -19,7 +19,7 @@ def parse_args(argv=None):
     ap.add_argument("--wayland", action="store_true",
                     help="usar Wayland nativo en vez de XWayland (no se mantiene encima)")
     ap.add_argument("--cmd", choices=COMMANDS, help="enviar una orden a la app ya abierta y salir")
-    ap.add_argument("--install-menu", action="store_true", help="añadir «Apuntador» al menú de aplicaciones")
+    ap.add_argument("--install-menu", action="store_true", help="añadir «Voxline» al menú de aplicaciones")
     ap.add_argument("--uninstall-menu", action="store_true", help="quitarlo del menú de aplicaciones")
     return ap.parse_args(argv)
 
@@ -55,7 +55,7 @@ def main(argv=None):
     qt_es = QTranslator(qapp)
     if qt_es.load("qtbase_es", QLibraryInfo.path(QLibraryInfo.LibraryPath.TranslationsPath)):
         qapp.installTranslator(qt_es)
-    qapp.setApplicationName("Teleprompter")
+    qapp.setApplicationName("Voxline")
     qapp.setDesktopFileName(DESKTOP_ID)  # KDE asocia las ventanas a la entrada del menú (icono)
     qapp.setWindowIcon(QIcon(str(ICON_PATH)))
     qapp.setQuitOnLastWindowClosed(False)

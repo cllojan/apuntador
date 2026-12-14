@@ -1,10 +1,10 @@
 """Entrada en el menú de aplicaciones (KDE, GNOME… cualquier escritorio Linux freedesktop).
 
-    python teleprompter.py --install-menu     # crea "Apuntador" en el menú, con icono
+    python teleprompter.py --install-menu     # crea "Voxline" en el menú, con icono
     python teleprompter.py --uninstall-menu   # la quita
 
-Crea ~/.local/share/applications/apuntador.desktop (que ejecuta run.sh de esta carpeta) y
-copia el icono a ~/.local/share/icons/hicolor/scalable/apps/apuntador.svg.
+Crea ~/.local/share/applications/voxline.desktop (que ejecuta run.sh de esta carpeta) y
+copia el icono a ~/.local/share/icons/hicolor/scalable/apps/voxline.svg.
 Sin Qt: se usa antes de arrancar la interfaz.
 """
 from __future__ import annotations
@@ -41,7 +41,7 @@ def desktop_entry(project_dir: Path = PROJECT_DIR) -> str:
     return "\n".join([
         "[Desktop Entry]",
         "Type=Application",
-        "Name=Apuntador",
+        "Name=Voxline",
         "GenericName=Teleprompter",
         "Comment=Teleprompter transparente que sigue tu voz",
         f"Exec=bash {_quote(str(run_sh))}",
@@ -51,7 +51,7 @@ def desktop_entry(project_dir: Path = PROJECT_DIR) -> str:
         "Categories=AudioVideo;Video;",
         "Keywords=guion;obs;grabar;voz;presentación;",
         "StartupNotify=true",
-        "StartupWMClass=Teleprompter",
+        "StartupWMClass=Voxline",
         "",
     ])
 
@@ -76,7 +76,7 @@ def install() -> int:
     desktop.write_text(desktop_entry(), encoding="utf-8")
     desktop.chmod(0o755)
     _refresh_menu()
-    print(f"Listo: «Apuntador» está en el menú de aplicaciones.\n  {desktop}\n  {icon}")
+    print(f"Listo: «Voxline» está en el menú de aplicaciones.\n  {desktop}\n  {icon}")
     return 0
 
 

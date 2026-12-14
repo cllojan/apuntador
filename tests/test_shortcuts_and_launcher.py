@@ -44,10 +44,10 @@ class DuplicatesTest(unittest.TestCase):
 
 class LauncherTest(unittest.TestCase):
     def test_desktop_entry(self):
-        entry = desktop_entry(Path('/home/yo/mis "cosas"/apuntador'))
-        self.assertIn('Exec=bash "/home/yo/mis \\"cosas\\"/apuntador/run.sh"', entry)
-        self.assertIn("Icon=apuntador", entry)
-        self.assertIn("StartupWMClass=Teleprompter", entry)
+        entry = desktop_entry(Path('/home/yo/mis "cosas"/voxline'))
+        self.assertIn('Exec=bash "/home/yo/mis \\"cosas\\"/voxline/run.sh"', entry)
+        self.assertIn("Icon=voxline", entry)
+        self.assertIn("StartupWMClass=Voxline", entry)
         self.assertTrue(entry.startswith("[Desktop Entry]\n"))
 
 
